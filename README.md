@@ -82,6 +82,7 @@ A short, hand-picked list of free tools, libraries and references for analysing 
 - [Lichess puzzles](https://lichess.org/training) - free tactics trainer with themes and rated puzzles.
 - [Lichess practice](https://lichess.org/practice) - guided drills for checkmates, endgames and strategy.
 - [Chess.com lessons](https://www.chess.com/lessons) - structured lessons (some require a paid plan).
+- [8th Rank](https://8thrank.app/) - free, open-source trainer for Windows, macOS, Linux and Android: lessons, offline puzzles, games against Stockfish with mistakes explained in plain words, and live classes for teachers ([source](https://github.com/Abhiraj-Tulsyan/eighth-rank)).
 
 ## Reference
 
