@@ -82,6 +82,7 @@ A short, hand-picked list of free tools, libraries and references for analysing 
 - [Lichess puzzles](https://lichess.org/training) - free tactics trainer with themes and rated puzzles.
 - [Lichess practice](https://lichess.org/practice) - guided drills for checkmates, endgames and strategy.
 - [Chess.com lessons](https://www.chess.com/lessons) - structured lessons (some require a paid plan).
+- [Paper Generals](https://papergenerals.com/puzzles) - free, ad-free, open-source browser chess (plus Xiangqi and Shogi) with interactive beginner lessons, daily puzzles, and printable cheat sheets ([source](https://github.com/hehehai/papergenerals)).
 
 ## Reference
 
